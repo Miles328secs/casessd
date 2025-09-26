@@ -1,0 +1,81 @@
+.text{
+    height: 400;
+    width: 1200;
+
+    position: fixed;
+    top: 30%;
+    left: 20%;
+    margin-top: -5%;
+    margin-left: auto;
+    margin-right: auto;
+    
+ }
+#abb{
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#HAU {
+    font-family: "Montserrat";
+    font-size: 20px;
+    text-align: center;
+ }
+#Ah2{
+    font-family: "Montserrat";
+    font-size: 20px;
+    text-align: center;
+ }
+ 
+ #p1b {
+    font-family: "Montserrat";
+    font-size:16px ;
+    margin: 14px;
+
+ }
+#p2b{
+    font-family: "Montserrat";
+    text-align:center;
+    padding: 0px;
+    margin-left: 17%;
+    font-size: 16px;
+
+}
+#AP1{
+    font-family: "Montserrat";
+    font-size: 20px;
+    text-align: center;
+}
+#p3b{
+    font-family: "Montserrat";
+    text-align: center;
+}
+#p4b ul{
+    list-style-type:none; 
+    
+}
+#AP2{
+    font-family: "Montserrat";
+    font-size: 20px;
+    text-align: center;
+}
+#ul1{
+    font-family: "Montserrat";
+    text-align:center;
+    padding: 0px;
+    margin: 0%;
+}
+#AP3{
+    font-family: "Montserrat";
+    font-size: 20px;
+    text-align: center;
+
+}
+
+#ul2{
+    font-family: "Montserrat";
+    text-align: center;
+}
+#pb5{
+    font-size: 16px;
+}

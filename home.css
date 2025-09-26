@@ -1,0 +1,434 @@
+@media screen and (max-width: 1920px){
+
+}
+body{
+    background-color:white;
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+    background-position: center;
+    background-size:cover;
+    margin: 0px;
+}
+
+.h1A{
+    text-align: left;
+    font-family: "Roboto";
+    font-size: 70px;
+    font-weight: 80px;
+    color: white;
+    font-weight: 100px;
+    margin: 100px;
+
+} 
+
+.navbar #l1{
+    list-style-type: none;
+    background-color:white;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    margin-bottom: 0px;
+    position: sticky;
+
+    
+}
+.navbar a{
+    color: green;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    font-family: 'Segoe UI';
+
+}
+.navbar a:hover{
+    background-color: rgb(223, 212, 212);
+    opacity: 0.8;
+    margin: 0px;
+}
+.navbar li{
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    float: right;
+}
+.navbar img{
+    height: 60px;
+    padding: 0px;
+    margin: 0px;
+    margin-bottom: 0px;
+
+}
+nav2{
+    position: relative;
+    box-shadow: 0 2px 4px 0 rgb(0,0,0.1);
+    fill-opacity: 0.3;
+}
+#nav2 ul{
+    list-style-type: none;
+    background-color:#3fc0fc;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    margin-bottom: 0px;
+  
+}
+
+#nav2 a{
+    color: whitesmoke;
+    font-family: sans-serif;
+    font-weight: bold ;
+    font-family: 'Segoe UI';
+    margin: 5px;
+}
+img{
+    height:50px;
+    width:fit-content;
+    
+}
+#img2{
+    height: 1439px;
+    background-position:center;
+    background-size: cover;
+    opacity: 0.5;
+    margin: 0px;
+    padding: 0px;
+}
+
+h1{
+    
+    font-weight: bolder;
+    font-family: serif;
+    font-size:100px;
+    padding: 0px;
+    margin: 179px;
+    text-shadow: rgb(0,0,0.1);
+}
+.ABh1{
+    font-family: Roboto;
+    text-align: left;
+    font-size: 25px;
+    font-weight: 5%;
+    color:#000066;
+    padding: 1%;
+    margin-left: 2.5%;
+
+ }
+
+.l2{
+    list-style-type: none;
+
+}
+hero{
+    background: url(images/IMG_1008.JPG); 
+    background-repeat: no-repeat; 
+    background-position: center;
+    background-size: cover; 
+    height: 850px;
+    margin: 0px;
+}
+
+.hero-section {
+     position: relative; /* Needed for overlay positioning */
+     background-image: url('images/IMG_7275.jpeg');
+     background-size: cover;
+     background-repeat: no-repeat;
+     height: 850px; /* Adjust as needed */
+     margin: 0px;
+     margin-top: -8%;
+   }
+
+blur-overlay{
+     position: absolute;
+     top: 0%;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     backdrop-filter: blur(10px);
+     margin-top: 0%;
+     margin: 0px;
+
+   }
+  
+
+.HD1{
+    margin-bottom:3%;
+}
+
+.aboutus{
+    position: relative;
+    height: 330px;
+    background-color: white;
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    margin-bottom: 3%; 
+
+}
+aboutpics{
+    height: 280px;
+    float: left;
+    border: 1px solid;
+    border-color: rgb(235, 228, 228);
+    border-style: solid;
+    border-radius:10px;
+    margin-right: 1%;
+
+    
+}
+#ablist{
+    color: white;
+    font-weight:20%;
+    font-size:113%;
+    font-family:"Montserrat";
+    font-style: normal;
+    font-optical-sizing:auto;
+    margin-left: 0%;
+    margin-top: -1%;
+}
+
+utton{
+    height: 50px;
+    width: 100px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size:large;
+    font-weight:bold;
+    
+
+}
+.OuR01{
+    list-style-type: none;
+}
+
+#Our1{
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: right;
+    font-size: 20px;
+    font-weight: 5%;
+    color: black;
+    padding: 1%;
+    margin-right:20px;
+}
+ 
+.ourwork{
+    position: relative;
+    height: 550px;
+    background-color:white;
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    margin-bottom: 1%;
+}
+
+.ourworkpics{
+    height: 400px;
+    float: right;
+    border: 1px solid;
+    border-color: white;
+    border-radius: 5px;
+    margin-right:31px;
+
+}
+
+.hr1{
+    float:right;
+    height:350px;
+    margin:-100px;
+    margin-top:-30px;
+    margin-right:190px;
+    border-radius: 6px;
+
+}
+
+.JDS{
+    font-family: "Roboto";
+    font-size: 15px;
+}
+
+.h3i{
+    font-family: "Montserrat";
+    font-size: 50px;
+    margin-top: -15px;
+}
+
+.button{
+    cursor: pointer;
+    margin-left: 30%;
+    margin-top: 30%;
+    border: none;
+    border-radius: 28px;
+    background-color:#FFFFFF;
+    height: 55px; 
+    font-family: "Roboto";
+    font-size: 23px;
+    font-weight:bold;
+    padding: 9px 50px;
+}
+.h4i{
+    font-family: "Montserrat";
+    color:#050505;
+    margin-top: -40px;
+    font-size: 2.2svh;
+    font-weight: 468;
+    
+}
+.direction-button{
+  display: flex; /* Aligns content (text and arrow) in a row */
+  align-items: center; /* Vertically centers content */
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px; 
+  margin-top: -45px;
+}
+
+.B2{
+    cursor: pointer;
+    margin-left: 0%;
+    margin-top: -2%;
+    border: none;
+    border-radius: 28px;
+    background-color:#007bff;
+    height: 50px; 
+    font-family: "Roboto";
+    font-size: 15px;
+    font-weight:bold;
+    color: white;
+    padding: 9px 27px;
+}
+
+.newlist{
+    list-style-type: none;
+    font-family:"Montserrat";
+    text-align: left;
+    font-size: 20px;
+    font-weight: 5%;
+    color: black ;
+    padding: 1%;
+    margin-right:px;
+}
+
+.accounting{
+    position: relative;
+    height:590px;
+    background-color: white;
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    margin-bottom: 3%;
+}
+
+.imagenew{
+    height: 550px;
+    float: left;
+    margin-top: 1.5%;
+    margin-left:10%;
+    margin-right: 5%;
+    margin-bottom:-10%;
+    border: none;
+    border-radius:5px;
+}
+
+.p2cc{
+    font-family: "Montserrat";
+    color: #050505;
+    font-size: px;
+}
+
+.b3{
+    cursor:pointer;
+    transform:;
+    margin-left: 70%;
+    margin-top: -9%;
+    margin-right: 200px;
+    border: none;
+    border-radius: 28px;
+    background-color:#007bff;
+    height: 50px; 
+    font-family: "Roboto";
+    font-size: 15px;
+    font-weight:bold;
+    color: white;
+    padding: 9px 27px;
+    float: right;
+}
+
+.h44{
+    font-size: 15px;
+    font-family: "Montserrat";
+    font-weight: 450;
+    margin-top:-5px;
+}
+
+.progress{
+    list-style-type:none;
+}
+box2{
+    width:500px;
+    height: 500px;
+    background-color: #050505;
+    float:right;
+}
+
+.books{
+    position: relative;
+    height:590px;
+    background-color: #040659;
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    margin-bottom: 3%;
+}
+
+.bo{
+    list-style-type: none;
+}
+
+.lurIn{
+    margin-top: 0%;
+}
+#pp{
+    font-family: "Roboto";
+    font-size: 50px;
+    color:white;
+    float: right;
+    margin: 100px;
+    margin-top: 5%;
+
+}
+
+.heronew{
+    width:500px;
+    height: 600px;
+    background-color: green;
+    float:right;
+    margin-top:10%;
+    margin-right: 10%;
+    opacity: 85%;
+}
+#b2{
+    font-size: 100px;
+}
+
+.bod{
+    list-style-type: none;
+}
+d1{
+    width:100px;
+    height: 100px;
+    background-color: white;
+    margin-bottom: -50%;
+}
+
+.abt00{
+    width: 1125px;
+    height: 225px;
+    background-color: oklab(23.79% -0.01154 -0.11274 / 0.918);
+    margin-left: 9%;
+    margin-right: 5%;
+    margin-top: 8%;
+    border-radius: 10px;
+}
